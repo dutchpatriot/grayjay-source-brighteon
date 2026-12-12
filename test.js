@@ -216,7 +216,10 @@ async function main() {
   check(
     "details subtitles",
     Array.isArray(details.subtitles) &&
-      (details.subtitles.length === 0 || details.subtitles[0].url.includes(".vtt")),
+      (details.subtitles.length === 0 ||
+        (details.subtitles[0].url.includes(".vtt") &&
+          !!details.subtitles[0].name &&
+          details.subtitles[0].format === "text/vtt")),
     JSON.stringify(details.subtitles)
   );
 

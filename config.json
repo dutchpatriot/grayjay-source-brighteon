@@ -7,7 +7,7 @@
   "sourceUrl": "https://raw.githubusercontent.com/dutchpatriot/grayjay-source-brighteon/main/config.json",
   "repositoryUrl": "https://github.com/dutchpatriot/grayjay-source-brighteon",
   "scriptUrl": "./script.js",
-  "version": 1,
+  "version": 2,
   "iconUrl": "./icon.png",
   "id": "0716687b-626b-4000-a04e-5f8d2f244db3",
   "scriptSignature": "",
@@ -31,6 +31,7 @@
   },
   "settings": [],
   "changelog": {
-    "1": ["Initial version: home feed, search, channels, video playback (HLS), subtitles"]
+    "1": ["Initial version: home feed, search, channels, video playback (HLS), subtitles"],
+    "2": ["Fix crash opening videos with subtitles (subtitles now include required name/format fields)", "Use PlatformID for channel ids", "Fix audio source codec field"]
   }
 }
