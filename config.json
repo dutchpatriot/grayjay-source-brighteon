@@ -1,0 +1,36 @@
+{
+  "name": "Brighteon",
+  "description": "Brighteon.com integration for GrayJay",
+  "author": "Pithagoras",
+  "authorUrl": "https://github.com/grayjay-sources",
+  "platformUrl": "https://www.brighteon.com",
+  "sourceUrl": "https://raw.githubusercontent.com/grayjay-sources/grayjay-source-brighteon/main/config.json",
+  "repositoryUrl": "https://github.com/grayjay-sources/grayjay-source-brighteon",
+  "scriptUrl": "./script.js",
+  "version": 1,
+  "iconUrl": "./icon.png",
+  "id": "0716687b-626b-4000-a04e-5f8d2f244db3",
+  "scriptSignature": "",
+  "scriptPublicKey": "",
+  "packages": ["Http"],
+  "allowEval": false,
+  "allowUrls": [
+    "brighteon.com",
+    "www.brighteon.com",
+    "video.brighteon.com",
+    "photos.brighteon.com",
+    "static.brighteon.com"
+  ],
+  "supportedClaimTypes": [3],
+  "authentication": {
+    "loginUrl": "https://www.brighteon.com/login",
+    "userAgent": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.230 Mobile Safari/537.36",
+    "domainHeadersToFind": {
+      "brighteon.com": []
+    }
+  },
+  "settings": [],
+  "changelog": {
+    "1": ["Initial version: home feed, search, channels, video playback (HLS), subtitles"]
+  }
+}
