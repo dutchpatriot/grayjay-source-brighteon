@@ -173,6 +173,7 @@ async function main() {
   // Search channels
   const ch = source.searchChannels("health ranger");
   check("searchChannels returns channels", ch.results.length > 0);
+  check("searchChannel id is PlatformID", ch.results[0].id instanceof PlatformID, String(ch.results[0].id));
   check(
     "channel url shape",
     ch.results[0].url.match(/brighteon\.com\/channels\/.+/),
@@ -183,6 +184,7 @@ async function main() {
   const channel = source.getChannel("https://www.brighteon.com/channels/hrreport");
   check("getChannel name", channel.name && channel.name.length > 0, channel.name);
   check("getChannel thumbnail", !!channel.thumbnail, channel.thumbnail);
+  check("getChannel id is PlatformID", channel.id instanceof PlatformID, String(channel.id));
 
   const contents = source.getChannelContents(
     "https://www.brighteon.com/channels/hrreport",

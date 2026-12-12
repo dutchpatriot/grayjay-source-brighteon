@@ -117,7 +117,7 @@ source.getChannel = function (url) {
   if (!channel) throw new ScriptException("Channel not found");
 
   return new PlatformChannel({
-    id: channel.id ?? shortUrl,
+    id: new PlatformID(PLATFORM, shortUrl, config.id),
     name: channel.name ?? shortUrl,
     thumbnail: channel.thumbnailUrl ?? "",
     banner: channel.mediaProfileUrl ?? "",
@@ -379,7 +379,7 @@ function mapSearchVideo(v) {
 function mapSearchChannel(c) {
   const shortUrl = c.shortUrl ?? "";
   return new PlatformChannel({
-    id: c.id ?? shortUrl,
+    id: new PlatformID(PLATFORM, shortUrl, config.id),
     name: c.name ?? shortUrl,
     thumbnail: c.thumbnailUrl ?? "",
     banner: "",
