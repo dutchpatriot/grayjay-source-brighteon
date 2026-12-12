@@ -23,15 +23,13 @@ Brighteon.com integration for [GrayJay](https://github.com/futo-org/grayjay-andr
 
 ## Installation
 
-1. Create a GitHub repository and push these files.
-2. Make sure `sourceUrl` and `repositoryUrl` in `config.json` point to it.
-3. In GrayJay: **Add plugins → Add by URL** and enter:
+In GrayJay: **Add plugins → Add by URL** and enter:
 
 ```
-grayjay://plugin/<raw-url-to-config.json>
+grayjay://plugin/https://raw.githubusercontent.com/dutchpatriot/grayjay-source-brighteon/main/config.json
 ```
 
-Or open the `config.json` raw URL directly in GrayJay.
+Or open that `config.json` raw URL directly in GrayJay.
 
 ## Testing locally
 
